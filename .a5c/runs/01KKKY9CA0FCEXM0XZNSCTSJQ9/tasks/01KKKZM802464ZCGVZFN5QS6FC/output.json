@@ -1,1 +1,0 @@
-{"filesCreated": ["TransactionListScreen.kt", "AddEditTransactionScreen.kt", "TransactionListViewModel.kt"], "screens": ["TransactionListScreen", "AddEditTransactionScreen", "MonthlySummaryScreen", "RecurringScreen", "SettingsScreen"], "viewModels": ["TransactionListViewModel", "AddEditTransactionViewModel", "MonthlySummaryViewModel", "RecurringViewModel", "SettingsViewModel"]}
